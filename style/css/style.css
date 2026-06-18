@@ -1,0 +1,857 @@
+@font-face{
+    font-family: chakra-petch700;
+    src:url(../fonts/Chakra_Petch/ChakraPetch-Bold.ttf)
+}
+@font-face{
+    font-family: chakra-petch400;
+    src:url(../fonts/Chakra_Petch/ChakraPetch-Regular.ttf)
+}
+@font-face{
+    font-family: days-one;
+    src:url(../fonts/Days_One/DaysOne-Regular.ttf)
+}
+
+*{
+    font-family: chekra-petch400;
+}
+html{
+    scroll-behavior: smooth;
+}
+
+html::selection{
+    background-color: #cbfe1c;
+    color: #000000;
+}
+
+
+/* ############################Start navbar############################*/
+.mynav{
+    background-color: #0b0e13;
+    border-bottom: 1px solid #1e2939;
+}
+.logo h1{
+    font-family: chakra-petch700;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 28px;
+    text-align: center;
+    margin-top: 8px;
+    color: #cbfe1c;
+}
+.logo{
+    width: 11%;
+}
+.logo .gama-icon{
+    color: #cbfe1c;
+}
+
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active,
+.navbar-nav .nav-link:focus{
+    color: #cbfe1c;
+}
+ .navbar-nav .nav-link {
+    font-family: chakra-petch400;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    color: white;
+}
+
+.form{
+    width:15%;
+}
+.form .sign-btn{
+    font-family: chakra-petch700;
+    font-size: 16px;
+    line-height: 24px;
+    background: #cbfe1c
+;
+}
+/* ############################End navbar############################*/
+/* ############################start header############################*/
+
+.header{
+    background-image:url(../images/hero-bg.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    }
+.header .layer{
+    background-color: rgb(0, 0, 0,0.9);
+}
+.header h2{
+    font-family: days-one;
+    font-size: 60px;
+    font-weight: 700;
+    line-height: 75px;
+    color: white;
+}
+.header h2 span{
+    font-family: days-one;
+    font-size: 60px;
+    font-weight: 700;
+    line-height: 75px;
+    color: #cbfe1c;
+}
+
+.header p{
+    font-family: chakra-petch400;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 26px;
+    color: white;
+}
+.startbtn{
+    background-color: #cbfe1c;
+    color: rgb(0, 0, 0);
+    position: relative;
+    overflow: hidden;
+
+}
+.startbtn::before ,.watchbtn::before{
+    content:"";
+    background-image: linear-gradient(90deg, #0000, #fff6, #0000);
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    left: -100%;
+    top: 0;
+    transition: left 0.6s;
+    -webkit-transition: left 0.6s;
+    -moz-transition: left 0.6s;
+    -ms-transition: left 0.6s;
+    -o-transition: left 0.6s;
+}
+.startbtn:hover::before , .watchbtn:hover::before{
+    left: 100%;
+    top:0;
+    
+}
+.watchbtn:hover , .view-all-gamed-btn:hover{
+    background-color: #cbfe1c;
+    color: rgb(0, 0, 0);
+}
+.watchbtn ,.view-all-gamed-btn{
+    color: #cbfe1c;
+    border: 3px solid #cbfe1c;
+    background-color: rgb(255, 255, 255,0);
+    position: relative;
+    overflow: hidden;
+}
+
+.buttons button{
+    font-family: chakra-petch700;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 24px;
+    
+}
+
+.imagediv{
+    position: relative;
+    border-radius: 20px;
+        background: linear-gradient(
+        90deg,
+        #cbfe1c,
+        #00d4ff
+    );
+    height: 70%;
+   
+}
+.headerimage{
+    border-radius: 20px;
+    -webkit-border-radius: 20px;
+    -moz-border-radius: 20px;
+    -ms-border-radius: 20px;
+    -o-border-radius: 20px;
+}
+.activeplayer{
+    background-color: #0b0e13;
+    border: 1px solid #1e2939;
+
+
+}
+.fa-trophy{
+    color:#cbfe1c;
+    font-size: 20px;
+}
+.playerno span{
+    font-family: chakra-petch400;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 16px;
+    color: #525861;
+
+}
+.playerno p{
+    font-family: chakra-petch700;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 28px;
+    color: white;
+
+}
+
+
+
+
+/* ############################End header############################*/
+/* ############################start our games############################*/
+.our-game , .our-team{
+    background-color: #0b0e13;
+}
+.our-games-description{
+    text-align: center;
+}
+.our-games-description h2{
+    font-family: chakra-petch700;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 24px;
+    color: #cbfe1c;
+    position: relative;
+
+}
+.our-games-description h2::before{
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 55%;
+    width:70px;
+    height: 2px;
+    background-image: linear-gradient(to right,#cbfe1c,#ffffff00);
+    border-radius: 2px;
+    -webkit-border-radius: 2px;
+    -moz-border-radius: 2px;
+    -ms-border-radius: 2px;
+    -o-border-radius: 2px;
+}
+
+.our-games-description h2::after{
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 39.5%;
+    width:70px;
+    height: 2px;
+    background-image: linear-gradient(to left,#cbfe1c,#ffffff00);
+    border-radius: 2px;
+    -webkit-border-radius: 2px;
+    -moz-border-radius: 2px;
+    -ms-border-radius: 2px;
+    -o-border-radius: 2px;
+}
+.our-games-description h3{
+    font-family: days-one;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 48px;
+    color: #ffffff;
+}
+
+.carousel-item .row .col .imgdiv1:hover{
+    border: 2px solid #cbfe1c;
+
+}
+ .carousel-item .row .col .imgdiv1:hover::after{
+    content: "";
+    position: absolute;
+    inset: 0;
+    box-shadow: inset 0 -80px 80px -40px #cbfe1c;
+    border-radius: 10px;
+    pointer-events: none;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+    z-index: 1;
+    
+}
+.imgdiv1{
+    min-height: 280px;
+}
+.gamedetails{
+    top:-70px;
+    transition: all 0.3s;
+    -webkit-transition: all 0.3s;
+    -moz-transition: all 0.3s;
+    -ms-transition: all 0.3s;
+    -o-transition: all 0.3s;
+
+    font-family: chekra-petch700;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 16px;
+    
+
+
+}
+.gamedetails div{
+    
+    background-color: rgba(0, 0, 0, 0.7);
+}
+.gamedetails div i{
+    color:#cbfe1c;
+}
+.carousel-item .row .col .imgdiv1:hover .gamedetails{
+    top:0;
+}
+
+.gamename{
+    bottom:-70px;
+    transition: all 0.3s;
+    -webkit-transition: all 0.3s;
+    -moz-transition: all 0.3s;
+    -ms-transition: all 0.3s;
+    -o-transition: all 0.3s;
+
+
+}
+.gamename p{
+    font-family: chekra-petch700;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 16px;
+}
+.carousel-item .row .col .imgdiv1:hover .gamename{
+    bottom:0;
+}
+.gamedetails,
+.gamename{
+    z-index: 2;
+}
+.carousel-control-next , .carousel-control-prev{
+    width:50px;
+    height: 50px;
+
+}
+.view-all-gamed-btn{
+    font-family: chakra-petch700;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 28px;
+}
+
+/* ############################End our games############################*/
+/* ############################start what we do############################*/
+
+.our-games-description p{
+    font-family: chakra-petch700;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 48px;
+    color: #ffffff;
+}
+.our-games-description p span{
+    font-family: chakra-petch700;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 48px;
+    color: #cbfe1c;
+}
+.we-do .row .col .imgdiv1{
+    background-color: #1a1a1a;
+    border: 2px solid #1e2939;
+}
+.imgdiv1 .we-do-icon{
+    background-color: #1e2939;
+    color: #cbfe1c;
+    padding: 35px;
+    font-size: 20px;
+     width: 70px;
+    height: 70px;
+}
+.imgdiv1 .we-do-title{
+    font-family: days-one;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 25px;
+    color: #ffffff;
+    width: 80%;
+}
+
+.we-do .row .col .imgdiv1:hover{
+     border: 2px solid #cbfe1c;
+
+}
+.we-do .row .col .imgdiv1:hover i{
+    background-color: #cbfe1c;
+    color: black;
+
+}
+.we-do .row .col .imgdiv1::after{
+    content: "";
+    position: absolute;
+    top:-10%;
+    left: 0%;
+    border-top: 30px solid transparent;
+    border-left: 30px solid transparent;
+    border-bottom: 30px solid #cbfe1c;
+    rotate: -180deg;
+    transition: all 0.3s;
+    -webkit-transition: all 0.3s;
+    -moz-transition: all 0.3s;
+    -ms-transition: all 0.3s;
+    -o-transition: all 0.3s;
+}
+.we-do .row .col .imgdiv1:hover::after{
+    top:7%;
+    left: 7%;
+}
+.we-do .row .col .imgdiv1:hover::before{
+  bottom:7%;
+  right: 7%;
+
+}
+.imagediv{
+    position: relative;
+}
+.we-do .row .col .imgdiv1::before{
+     content: "";
+     position: absolute;
+     bottom:-7%;
+     right: -7%;
+     transition: all 0.3s;
+     border-bottom: 30px solid transparent;
+     border-right: 30px solid transparent;
+     border-top: 30px solid #cbfe1c;
+     rotate: 180deg;
+     -webkit-transition: all 0.3s;
+     -moz-transition: all 0.3s;
+     -ms-transition: all 0.3s;
+     -o-transition: all 0.3s;
+}
+.horizontal-line{
+    
+    width: 70%;
+    height: 5px;
+    margin: auto;
+background-image: radial-gradient(circle, #cbfe1c 0%, #ffffff00 70%);
+    margin-top: 50px;
+}
+/* ############################End what we do############################*/
+/* ############################start scroll section############################*/
+.scroll{
+    background-color: #0b0e13;
+    background-image: radial-gradient(
+    ellipse 500px 200px at center,
+    #cbfe1c,
+    transparent
+);
+}
+.scroll1{
+    animation-name: scrolling;
+    animation-duration: 20s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+
+.scroll2{
+    animation-name: scrollingreverse;
+    animation-duration: 20s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+.scroll1 img , .scroll2 img{
+    width: 100px;
+    height: 100px;
+    border-radius: 10px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+}
+
+@keyframes scrolling {
+    0%{
+        transform:translateX(0%);
+        -webkit-transform:translateX(0%);
+        -moz-transform:translateX(0%);
+        -ms-transform:translateX(0%);
+        -o-transform:translateX(0%);
+}
+100%{
+    transform: translateX(100%);
+    -webkit-transform: translateX(100%);
+    -moz-transform: translateX(100%);
+    -ms-transform: translateX(100%);
+    -o-transform: translateX(100%);
+}
+}
+@keyframes scrollingreverse {
+    0%{
+        transform:translateX(100%);
+        -webkit-transform:translateX(100%);
+        -moz-transform:translateX(100%);
+        -ms-transform:translateX(100%);
+        -o-transform:translateX(100%);
+}
+100%{
+    transform: translateX(0%);
+    -webkit-transform: translateX(0%);
+    -moz-transform: translateX(0%);
+    -ms-transform: translateX(0%);
+    -o-transform: translateX(0%);
+}
+    
+}
+/* ############################end scroll section############################*/
+
+/* ############################### start our team######################*/
+.our-team h3{
+    font-family: days-one;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 48px;
+    color: #ffffff;
+}
+
+.our-team p , .contact-us P{
+    font-family: chakra-petch400;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 28px;
+    color: #99a1af;
+}
+.discription-team-member .name h4{
+
+    font-family: days-one;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 28px;
+    color: #ffffff;
+}
+.discription-team-member .name p{
+
+    font-family: chakra-petch400;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    color:#ffffff;
+}
+.discription-team-member .name span{
+
+    font-family: chakra-petch400;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 16px;
+    color:#99a1af;
+}
+
+.discription-team-member .nekname{
+    transform: rotate(90deg);
+    -webkit-transform: rotate(90deg);
+    -moz-transform: rotate(90deg);
+    -ms-transform: rotate(90deg);
+    -o-transform: rotate(90deg);
+    width: fit-content;
+    height: fit-content;
+    margin-top: 50px;
+    font-family: chakra-petch700;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 28px;
+    color:#ffffff;
+}
+
+
+.imgdiv img{
+    filter: grayscale(100%);
+    transition: all .6s;
+}
+
+.imgdiv::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: rgba(0,0,0,.3);
+
+    transition: all .6s;
+
+    z-index: 2;
+}
+
+.imgdiv:hover img 
+{
+    filter: grayscale(0%);
+
+}
+.imgdiv:hover  .discription-team-member .nekname ,
+.imgdiv:hover .discription-team-member .name p {
+    color: #cbfe1c;
+
+}
+
+.imgdiv:hover::before{
+    transform: translateY(-100%);
+    -webkit-transform: translateY(-100%);
+    -moz-transform: translateY(-100%);
+    -ms-transform: translateY(-100%);
+    -o-transform: translateY(-100%);
+}
+/* ############################### end our team######################*/
+/* ############################### start cobtact us######################*/
+.contact-us {
+    background-color: #0e141f;
+}
+.location , .form-conect-us{
+    background-color: #1e2939;
+    margin-bottom: 50px;
+}
+ .location .icon i{
+    color: black;
+    background-color: #cbfe1c;
+    width: 70px;
+    height: 70px;
+
+}
+.location .data-location h4{
+    font-family: days-one;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 28px;
+    color:#ffffff;
+
+}
+.location .data-location p{
+    font-family: chakra-petch400;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    color:oklch(0.707 0.022 261.325);
+
+}
+.join{
+    background-image: linear-gradient(
+        90deg,
+        #cbfe1c,
+        #00d4ff
+    );
+}
+.join h4{
+    font-family: days-one;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 32px;
+    color:#000000;
+}
+
+.join p{
+    font-family: chakra-petch400;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    color:#000000;
+}
+
+ .join .joinicon i{
+    color: #cbfe1c;
+    background-color: black;
+    width: 50px;
+    height: 50px;
+
+}
+ .join .joinicon a i:hover{
+    
+   opacity: 0.7;
+  
+
+}
+
+
+.form-conect-us h4{
+    font-family: days-one;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 32px;
+    color:#ffffff;
+}
+
+.form-conect-us label{
+    font-family: chakra-petch700;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 20px;
+    color:#ccd0d8;
+}
+
+.form-conect-us input , .r-input{
+    background-color: #364153;
+
+}
+label{ margin-top: 10px;}
+.r-input::placeholder {
+    color: #8e959e;
+    font-size: 16px;
+    font-family: chakra-petch400;
+    
+}
+
+.form-select{
+    color: #d2d4d7;
+    font-size: 16px;
+    font-family: chakra-petch400;
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23d2d4d7' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e");
+
+}
+
+.r-input:focus{
+    box-shadow:  none;
+    border:3px solid #cbfe1c;
+    background-color:#364153 ;
+}
+
+#checkDefault{
+    background-color: white;
+}
+#form-check-label{
+    font-size: 14px;
+    font-family: chakra-petch400;
+    color: oklch(0.707 0.022 261.325)
+;
+}
+
+.send-message-btn{
+    color: #000000;
+    font-size: 18px;
+    font-family: chakra-petch700;
+}
+hr{
+    color: #8e959e;
+    margin-top: 50px;
+}
+
+.support-available h5{
+    color: #cbfe1c;
+    font-size: 24px;
+    font-family: chakra-petch700;
+}
+
+.support-available p{
+    font-size: 14px;
+    font-family: chakra-petch400;
+}
+/* ############################### end cobtact us######################*/
+/* ############################### start footer######################*/
+
+.vision{
+    font-size: 16px;
+    font-family: chakra-petch400;
+    line-height: 24px;
+    color: oklch(0.707 0.022 261.325);
+
+}
+.footer h4{
+     font-size: 20px;
+    font-family: days-one;
+    color: rgb(241, 241, 241);
+}
+
+
+.footer i{
+    color: #99a1af;
+}
+.footer i:hover{
+    color: #cbfe1c;
+}
+.footer li{
+    list-style: none;
+    
+}
+ul{
+    padding-left: 0;
+}
+
+.footer ul li a{
+     font-size: 16px;
+    font-family: chakra-petch400;
+    font-weight: 400;
+    color: oklch(0.707 0.022 261.325);
+    text-decoration: none;
+}
+
+.footer ul li a:hover{
+  
+    color:#cbfe1c;
+}
+.down-section h5 ,.down-section p{
+     font-size: 16px;
+    font-family: chakra-petch400;
+    font-weight: 400;
+    color: oklch(0.707 0.022 261.325);
+}
+.footer hr{
+    color: #1e2939;
+    opacity: 1;
+}
+/* ############################### end footer######################*/
+
+
+
+ 
+@media (max-width: 767.98px){
+
+    .header h2 , .header h2 span{
+        text-align: center;
+        font-size: 32px;
+        font-weight: 700;
+        line-height: 39px;
+        margin: 0  50px;
+
+    }
+  
+   
+    .header p{
+        font-size: 12px;
+        line-height: 20px;
+        text-align: center;
+    }
+    .buttons{
+        flex-direction: column;
+    }
+    .startbtn , .watchbtn{
+        width: 100%;
+    }
+    .carsolcontrol{
+        flex-direction: column;
+    }
+    .our-games-description h3{
+    font-family: chakra-petch700;
+    font-size: 21px;
+    font-weight: 700;
+    line-height: 28px;
+    color: #ffffff;
+}
+.our-games-description p ,.our-games-description p span{
+    font-size: 21px;
+}
+
+    .imagediv{
+        height: 50%;
+    }
+    .imgdiv img {
+        max-height: 300px;
+        object-fit: cover;
+    }
+
+    .view-all-gamed-btn{
+        width: 100%;
+    }
+    .our-games-description h2::after{
+        left:14.5%;
+    }
+     .our-games-description h2::before{
+        left:66%;
+    }
+    .imgdiv1 .we-do-title{
+    font-size: 16px;
+    }
+
+.imgdiv1 .we-do-icon{
+    font-size: 15px;
+   }
+}
